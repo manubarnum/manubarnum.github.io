@@ -60,11 +60,11 @@
     crossorigin="anonymous"
     referrerpolicy="no-referrer"
   />
-  <link href="{{ '/css/grayscale.css' | relative_url }}" rel="stylesheet" />
+  <link href="{{ '/css/grayscale.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet" />
 
   {% if page.layout == "post" %}
-  <link href="{{ '/css/everforest.css' | relative_url }}" rel="stylesheet" />
-  <link href="{{ '/css/share.css' | relative_url }}" rel="stylesheet" />
+  <link href="{{ '/css/everforest.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet" />
+  <link href="{{ '/css/share.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet" />
   {% endif %}
 
   <!-- Fonts -->
