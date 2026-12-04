@@ -1,7 +1,7 @@
 <!-- Post List Start -->
 
 <div class="post-list-item">
-  <span class="post-date">{{ post.date | date_to_string }}</span>
+  <span class="post-date">{% include date-fr.html date=post.date %}</span>
   <span class="post-category">
     <a
       class="category"

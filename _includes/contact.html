@@ -4,27 +4,42 @@
 >
   <div class="row justify-content-center">
     <div class="col-md-10 col-12">
-      {{ page.content | markdownify }} {% if site.email %} {% if site.email
-      contains '@' %} {% assign newemail = site.email | split: '@' %}
-      <p class="pt-3">Faites-moi un e-mail si vous êtes intéressé par mon travail !</p>
-      <p>
-        <script>
-          function join_at_email(user, domain) {
-            return user && domain ? user + "@" + domain : "";
-          }
-          document.write(
-            '<a href="mailto:' +
-              join_at_email("{{ newemail[0] }}", "{{ newemail[1] }}") +
-              '">' +
-              join_at_email("{{ newemail[0] }}", "{{ newemail[1] }}") +
-              "</a>",
-          );
-        </script>
-      </p>
+      {{ page.content | markdownify }}
+      {% if site.formspree-id and site.formspree-id != "" %}
+      <p class="pt-3">Écrivez-moi si vous êtes intéressé par mon travail !</p>
+      <form
+        class="contact-form text-start"
+        action="https://formspree.io/f/{{ site.formspree-id }}"
+        method="POST"
+      >
+        <div class="mb-3">
+          <label for="contact-nom" class="form-label">Nom</label>
+          <input type="text" id="contact-nom" name="nom" class="form-control" autocomplete="name" required />
+        </div>
+        <div class="mb-3">
+          <label for="contact-email" class="form-label">Adresse e-mail</label>
+          <input type="email" id="contact-email" name="email" class="form-control" autocomplete="email" required />
+        </div>
+        <div class="mb-3">
+          <label for="contact-message" class="form-label">Message</label>
+          <textarea id="contact-message" name="message" class="form-control" rows="5" required></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="Message depuis {{ site.url | remove: 'https://' }}" />
+        <input type="text" name="_gotcha" class="contact-piege" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="text-center">
+          <button type="submit" class="btn btn-default btn-lg">Envoyer</button>
+        </div>
+      </form>
       {% else %}
-      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-      {% endif %} {% endif %}
+      {% assign linkedin = site.social | where: "icon", "linkedin-in" | first %}
+      {% if linkedin %}
+      <p class="pt-3">
+        Écrivez-moi sur
+        <a href="{{ linkedin.url }}" target="_blank" rel="noopener">LinkedIn</a>
+        si vous êtes intéressé par mon travail !
+      </p>
+      {% endif %}
+      {% endif %}
     </div>
   </div>
 </section>
-

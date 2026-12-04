@@ -51,6 +51,8 @@ sans erreur, puis à relire la page générée.
 | Parcours professionnel (frise chronologique)         | `_config.yml` → `events` (du plus récent au plus ancien) |
 | Texte de présentation (« À propos », bas d'article) | `_config.yml` → `author_blurb`                |
 | Réseaux sociaux                                      | `_config.yml` → `social`                      |
+| Formulaire de contact (identifiant Formspree)        | `_config.yml` → `formspree-id`                |
+| Image d'aperçu des partages (LinkedIn…), 1200 × 630  | `_config.yml` → `og-image`, `img/apercu-partage.jpg` |
 | Sections affichées sur l'accueil et libellés du menu | `_config.yml` → `pages_list`                  |
 | Gabarits HTML des sections                           | `_includes/` (about, timeline, contact…)      |
 | Mise en page                                         | `_layouts/`                                   |
@@ -95,8 +97,13 @@ Chaque catégorie et chaque tag doit avoir sa page dans `categories/` et `tags/`
   `.gitkeep`, ignoré par les scripts `bin/`.
 - `background-img` est défini dans `_config.yml` mais le thème actuel ne
   l'utilise pas : l'accueil a un fond uni.
-- L'adresse `email` du contact est une adresse jetable : la changer seulement à
-  la demande du propriétaire.
+- Contact : aucune adresse e-mail n'est publiée. Avec `formspree-id` renseigné,
+  `_includes/contact.html` affiche un formulaire Formspree ; sinon il renvoie vers
+  le lien LinkedIn de `social`. Ne pas remettre d'adresse en clair sur le site.
+- Dates : toujours passer par `{% include date-fr.html date=... %}`, jamais
+  `date_to_string` (mois en anglais).
+- Balises d'aperçu (Open Graph) dans `_includes/head.html` : un article peut
+  définir `description:` dans son front matter, sinon l'extrait est utilisé.
 - Les workflows tournent sur `ubuntu-24.04` (et non `ubuntu-latest`) pour éviter
   qu'un changement d'image GitHub ne casse le déploiement. Le monter quand GitHub
   annoncera le retrait de cette image.
