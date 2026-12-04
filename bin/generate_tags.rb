@@ -2,6 +2,7 @@
 
 # frozen_string_literal: true
 
+require 'date'
 require 'yaml'
 
 POSTS_DIR = '_posts'
@@ -10,7 +11,7 @@ TAGS_DIR = 'tags'
 Dir.foreach(POSTS_DIR) do |post|
   next if ['.', '..', '.DS_Store', '.gitkeep'].include?(post)
 
-  post_yaml = YAML.load_file("#{POSTS_DIR}/#{post}")
+  post_yaml = YAML.load_file("#{POSTS_DIR}/#{post}", permitted_classes: [Date, Time])
   unless post_yaml['tags']&.nil?
     post_yaml['tags'].each do |tag|
       tag.downcase!

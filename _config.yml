@@ -18,6 +18,9 @@ description: "Blog et site web d'Emmanuel Enkirche. Quelques notes sur mon parco
 keywords: "enkirche, emmanuel, logisticien, formateur, CV"
 favicon: "/img/point-favicon.ico"
 
+# Image d'aperçu lors des partages (LinkedIn, etc.), 1200 × 630
+og-image: "/img/apercu-partage.jpg"
+
 # Icônes de l'application web (manifest.json)
 icon-36p: "img/web-app/point-36p.png"
 icon-48p: "img/web-app/point-48p.png"
@@ -29,15 +32,6 @@ icon-192p: "img/web-app/point-192p.png"
 ################
 # Header layout#
 ################
-black-favicon: "/img/point-favicon.ico"
-
-# Icônes de l'application web (manifest.json)
-icon-36p: "img/web-app/point-36p.png"
-icon-48p: "img/web-app/point-48p.png"
-icon-72p: "img/web-app/point-72p.png"
-icon-96p: "img/web-app/point-96p.png"
-icon-144p: "img/web-app/point-144p.png"
-icon-192p: "img/web-app/point-192p.png"
 background-img: "../img/fonddecran.jpg"
 
 ##############################
@@ -140,7 +134,9 @@ timeline-img: "/img/timeline/defaut.png"
 # Contact #
 ###########
 
-email: "alt.r4-5oi0upwb@yopmail.com"
+# Formulaire de contact : identifiant Formspree (la fin de l'adresse
+# https://formspree.io/f/XXXXXXXX). Vide = renvoi vers LinkedIn.
+formspree-id: ""
 
 ################
 # Author Blurb #
