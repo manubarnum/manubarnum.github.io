@@ -15,7 +15,8 @@ en français.
 
 ## Stack
 
-- Jekyll 4.2.2, Ruby 3.1.1 (`.ruby-version`)
+- Jekyll 4.4.1, Ruby 3.4 (`.ruby-version`, lu aussi par les workflows)
+- Sass compilé par Dart Sass (`sass-embedded`) : utiliser `@use`, pas `@import`
 - Plugins : `jekyll-paginate`, `jekyll-spaceship` (Mermaid, tableaux enrichis)
 - Bootstrap + SCSS (`_sass/`, `css/`), coloration syntaxique `everforest`
 - Commentaires Cusdis (`cusdis-app-id` dans `_config.yml`)
@@ -96,5 +97,12 @@ Chaque catégorie et chaque tag doit avoir sa page dans `categories/` et `tags/`
   l'utilise pas : l'accueil a un fond uni.
 - L'adresse `email` du contact est une adresse jetable : la changer seulement à
   la demande du propriétaire.
+- Les workflows tournent sur `ubuntu-24.04` (et non `ubuntu-latest`) pour éviter
+  qu'un changement d'image GitHub ne casse le déploiement. Le monter quand GitHub
+  annoncera le retrait de cette image.
+- `Gemfile.lock` couvre Linux et macOS (Intel et ARM). Après une modification du
+  `Gemfile`, le régénérer avec `bundle lock` et le committer.
+- `jekyll-spaceship` n'est plus maintenu (dernière version en 2021) ; il a besoin
+  de la gem `ostruct`, déclarée explicitement dans le `Gemfile`.
 - Conserver les en-têtes de copyright du thème dans `_includes/` et le fichier
   `LICENSE` (Apache 2.0).

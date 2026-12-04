@@ -1,14 +1,21 @@
-FROM jekyll/jekyll:4.2.2
+FROM ruby:3.4-slim
 
-# install dependencies
+# outils de compilation pour les extensions natives des gems
+RUN apt-get update \
+  && apt-get install -y --no-install-recommends build-essential git \
+  && rm -rf /var/lib/apt/lists/*
+
 WORKDIR /srv/jekyll
+
+# installer les dépendances
 COPY Gemfile Gemfile.lock ./
 RUN bundle install
 
-# copy rest of the files
+# copier le reste du site
 COPY . .
 
-# generate tags and categories
+# générer les pages de tags et de catégories
 RUN ruby bin/generate_tags.rb && ruby bin/generate_categories.rb
 
-CMD ["jekyll", "serve", "--livereload", "--force_polling"]
+EXPOSE 4000
+CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--livereload", "--force_polling"]

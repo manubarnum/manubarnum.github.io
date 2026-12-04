@@ -9,18 +9,12 @@ jobs:
   build-and-validate:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.1.1"
-
-      - name: Update RubyGems
-        run: gem update --system
-
-      - name: Install dependencies
-        run: bundle install
+          bundler-cache: true
 
       - name: Build site
         run: bundle exec jekyll build
