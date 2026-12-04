@@ -96,8 +96,10 @@ Chaque catégorie et chaque tag doit avoir sa page dans `categories/` et `tags/`
   minuscules, sans accent ni espace (ils servent de nom de fichier). Lancer les
   scripts `bin/` après chaque nouvel article, et ne publier un article qu'après
   relecture par le propriétaire (il paraît sous son nom).
-- `background-img` est défini dans `_config.yml` mais le thème actuel ne
-  l'utilise pas : l'accueil a un fond uni.
+- `background-img` (`_config.yml`) est la photo de fond de l'en-tête de l'accueil,
+  passée à la CSS par la variable `--intro-img` (`_includes/header.html`). Un voile
+  (`--intro-voile-*`, clair et sombre) garde le menu et la citation lisibles.
+  Supprimer la clé pour revenir à un fond uni.
 - Contact : aucune adresse e-mail n'est publiée. Avec `formspree-id` renseigné,
   `_includes/contact.html` affiche un formulaire Formspree ; sinon il renvoie vers
   le lien LinkedIn de `social`. Ne pas remettre d'adresse en clair sur le site.

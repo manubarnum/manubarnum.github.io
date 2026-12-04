@@ -1,5 +1,8 @@
 <!-- Intro Start -->
-<header class="intro">
+<header
+  class="intro{% if site.background-img %} intro--fond{% endif %}"
+  {% if site.background-img %}style="--intro-img: url('{{ site.background-img | relative_url }}')"{% endif %}
+>
   <div class="intro-body">
     <div class="container">
       <div class="row">

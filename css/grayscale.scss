@@ -831,3 +831,34 @@ body {
   height: 1px;
   overflow: hidden;
 }
+
+// Photo de fond de l'en-tête (background-img dans _config.yml)
+:root {
+  --intro-voile-haut: rgba(253, 246, 227, 0.85);
+  --intro-voile-bas: rgba(253, 246, 227, 0);
+}
+
+[data-theme="dark"] {
+  --intro-voile-haut: rgba(39, 46, 51, 0.85);
+  --intro-voile-bas: rgba(39, 46, 51, 0.35);
+}
+
+.intro--fond {
+  background-image:
+    linear-gradient(
+      to bottom,
+      var(--intro-voile-haut) 0,
+      var(--intro-voile-bas) 9rem,
+      var(--intro-voile-bas) 100%
+    ),
+    var(--intro-img);
+  background-position: center 65%;
+  background-repeat: no-repeat;
+
+  .intro-text {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    background-color: var(--intro-voile-haut);
+    border-radius: 0.3rem;
+  }
+}
