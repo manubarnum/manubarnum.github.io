@@ -1,6 +1,8 @@
 ---
 ---
 
+@use "sass:color";
+
 // Share buttons - lightweight social sharing styles
 
 $share-colors: (
@@ -83,7 +85,7 @@ $share-colors: (
     background-color: $color;
 
     &:hover {
-      background-color: darken($color, 10%);
+      background-color: color.adjust($color, $lightness: -10%);
     }
   }
 }

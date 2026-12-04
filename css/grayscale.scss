@@ -1,9 +1,9 @@
 ---
 ---
 
-@import "themes";
+@use "themes";
 
-@import "syntax_{{ site.syntax_theme }}";
+@use "syntax_{{ site.syntax_theme }}";
 
 html,
 body {
