@@ -92,9 +92,10 @@ Chaque catégorie et chaque tag doit avoir sa page dans `categories/` et `tags/`
   interne (notes, docs, scripts).
 - La clé `À propos` de `pages_list` est aussi lue par `_includes/header.html`
   (lien du portrait) : renommer les deux ensemble.
-- `_posts/` est vide pour l'instant ; la section Blog est masquée dans
-  `pages_list`. Les dossiers `tags/` et `categories/` ne contiennent qu'un
-  `.gitkeep`, ignoré par les scripts `bin/`.
+- Articles : catégorie `Projets` pour les présentations de projets ; tags en
+  minuscules, sans accent ni espace (ils servent de nom de fichier). Lancer les
+  scripts `bin/` après chaque nouvel article, et ne publier un article qu'après
+  relecture par le propriétaire (il paraît sous son nom).
 - `background-img` est défini dans `_config.yml` mais le thème actuel ne
   l'utilise pas : l'accueil a un fond uni.
 - Contact : aucune adresse e-mail n'est publiée. Avec `formspree-id` renseigné,
