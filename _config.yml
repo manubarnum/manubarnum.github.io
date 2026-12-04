@@ -136,7 +136,7 @@ timeline-img: "/img/timeline/defaut.png"
 
 # Formulaire de contact : identifiant Formspree (la fin de l'adresse
 # https://formspree.io/f/XXXXXXXX). Vide = renvoi vers LinkedIn.
-formspree-id: ""
+formspree-id: "xaejwage"
 
 ################
 # Author Blurb #
