@@ -11,7 +11,7 @@ Avec Docker (aucune installation Ruby nécessaire) :
 docker-compose up --build
 ```
 
-Ou avec Ruby 3.1 :
+Ou avec Ruby 3.4 :
 
 ```shell
 bundle install

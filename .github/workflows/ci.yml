@@ -16,9 +16,6 @@ jobs:
         with:
           bundler-cache: true
 
-      - name: Afficher le Gemfile.lock généré
-        run: echo "=== LOCK START" && cat Gemfile.lock && echo "=== LOCK END"
-
       - name: Build site
         run: bundle exec jekyll build
 

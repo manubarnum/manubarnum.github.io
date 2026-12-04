@@ -8,7 +8,7 @@ RUN apt-get update \
 WORKDIR /srv/jekyll
 
 # installer les dépendances
-COPY Gemfile Gemfile.lock* ./
+COPY Gemfile Gemfile.lock ./
 RUN bundle install
 
 # copier le reste du site
