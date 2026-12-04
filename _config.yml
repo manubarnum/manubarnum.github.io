@@ -168,7 +168,7 @@ social:
 # Sections shown in the index page
 pages_list:
   À propos: "about"
-  #Blog: "latest-post"
+  Blog: "latest-post"
   Parcours: "timeline"
   Contact: "contact"
 
