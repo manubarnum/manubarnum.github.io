@@ -58,6 +58,9 @@ fait défiler les adhérents.
 
 L'extension est utilisée sur [spiphoto.fr](https://www.spiphoto.fr), dans
 l'en-tête (la pellicule des adhérents) et le pied de page (les partenaires).
-Elle est en **version 0.3.1**, sous licence GPL, et pourrait servir à n'importe
+Elle est en **version 0.3.3**, sous licence GPL, et pourrait servir à n'importe
 quelle association :
 [manubarnum/planche-contact](https://github.com/manubarnum/planche-contact).
+
+*Mis à jour le 8 décembre 2026 : version 0.3.3, qui corrige deux défauts
+d'affichage (dans le diaporama et dans les écrans d'administration des membres).*
