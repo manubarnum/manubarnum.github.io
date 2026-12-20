@@ -16,8 +16,7 @@ trésorier. Ce blog est l'occasion de les présenter.
 
 ## Autour du club photo
 
-Trois projets forment un ensemble : ils servent le même club, et se parlent
-entre eux.
+Ces projets servent le même club, et se parlent entre eux.
 
 - **[SPIPHOTO App]({% post_url 2026-12-04-application-mobile-spiphoto %})** :
   l'application mobile du club, en Flutter. On y feuillette les albums, on garde
@@ -27,6 +26,9 @@ entre eux.
 - **[Planche Contact]({% post_url 2026-12-04-planche-contact %})** : une
   extension WordPress pour présenter les adhérents et les partenaires, en grille,
   en pellicule ou en diaporama.
+- **[Phanélie]({% post_url 2026-12-20-phanelie-apprendre-la-photo %})** : une
+  application Android pour apprendre à se servir de son reflex, en manipulant
+  plutôt qu'en lisant.
 
 ## Pour la communauté Grav
 
