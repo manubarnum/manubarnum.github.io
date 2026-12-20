@@ -72,9 +72,9 @@ un millier de tests automatisés. Les traitements d'image lourds tournent en
 arrière-plan pour ne pas figer l'application, et une partie des outils reprend le
 code de l'[application SPIPHOTO]({% post_url 2026-12-04-application-mobile-spiphoto %}).
 
-Le projet a démarré le 16 décembre 2026. Chaque évolution passe par une branche
-et une relecture avant d'être intégrée, et les dernières modifications corrigent,
-un par un, les points relevés lors d'une revue de code.
+Le projet a démarré le 16 décembre 2026. Chaque évolution est développée sur sa
+propre branche, puis intégrée par une pull request, et les dernières
+modifications corrigent, un par un, les points relevés lors d'une revue de code.
 
 ## Où en est le projet
 
